@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Informasi Resmi Penulis — INKVENTURE S01 | Ranah Menulis</title>
+  <meta name="description" content="Portal informasi resmi khusus penulis terdaftar INKVENTURE S01 — Selamat Tinggal Luka, Halaman Baru di 2027. Panduan menulis, format naskah, timeline, royalti, dan penerbitan oleh Ranah Menulis.">
+  <meta name="theme-color" content="#35485C">
+  <link rel="icon" type="image/png" href="assets/logo-ranah-menulis.png">
+
+  <!-- Google Fonts: Inter (Single Font Family) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#beranda" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Reading Progress Indicator -->
+  <div class="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-bar" id="reading-progress"></div>
+  </div>
+
+  <!-- ==================================================================== -->
+  <!-- STICKY HEADER & NAVIGATION                                           -->
+  <!-- ==================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Portal Penulis INKVENTURE S01">
+        <img src="assets/logo-ranah-menulis.png" alt="Logo Ranah Menulis" class="brand-logo" width="96" height="32">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-meta">
+          <span class="brand-title">INKVENTURE S01</span>
+          <span class="brand-subtitle">Portal Penulis</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-desktop" aria-label="Navigasi utama portal">
+        <a href="#beranda" class="nav-link is-active" data-nav-section="beranda">Beranda</a>
+        <a href="#jenis-tulisan" class="nav-link" data-nav-section="jenis-tulisan">Jenis Tulisan</a>
+        <a href="#tema" class="nav-link" data-nav-section="tema">Tema</a>
+        <a href="#roadmap" class="nav-link" data-nav-section="roadmap">Roadmap</a>
+        <a href="#format" class="nav-link" data-nav-section="format">Format Naskah</a>
+        <a href="#timeline" class="nav-link" data-nav-section="timeline">Timeline</a>
+        <a href="#paket" class="nav-link" data-nav-section="paket">Paket &amp; Royalti</a>
+        <a href="#award" class="nav-link" data-nav-section="award">Award</a>
+        <a href="#faq" class="nav-link" data-nav-section="faq">FAQ</a>
+        <a href="#bantuan" class="nav-link" data-nav-section="bantuan">Bantuan</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" data-config-link="googleDriveProgram" target="_blank" rel="noopener noreferrer" class="btn btn-slate btn-sm header-drive-btn">
+          <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3.5 5.5A1.5 1.5 0 0 1 5 4h3.38a1.5 1.5 0 0 1 1.06.44l1.12 1.12c.28.28.66.44 1.06.44H15a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 15 16H5a1.5 1.5 0 0 1-1.5-1.5v-9Z" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span>Akses File</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="mobile-menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="menu-toggle-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <nav class="mobile-nav-grid" aria-label="Navigasi mobile">
+          <a href="#beranda" class="mobile-nav-link" data-nav-section="beranda">Beranda</a>
+          <a href="#jenis-tulisan" class="mobile-nav-link" data-nav-section="jenis-tulisan">Jenis Tulisan</a>
+          <a href="#tema" class="mobile-nav-link" data-nav-section="tema">Tema Buku</a>
+          <a href="#roadmap" class="mobile-nav-link" data-nav-section="roadmap">Roadmap Menulis</a>
+          <a href="#format" class="mobile-nav-link" data-nav-section="format">Format Naskah</a>
+          <a href="#etika" class="mobile-nav-link" data-nav-section="etika">Orisinalitas &amp; Etika</a>
+          <a href="#timeline" class="mobile-nav-link" data-nav-section="timeline">Timeline Program</a>
+          <a href="#paket" class="mobile-nav-link" data-nav-section="paket">Paket &amp; Royalti</a>
+          <a href="#award" class="mobile-nav-link" data-nav-section="award">Reader Reach Award</a>
+          <a href="#faq" class="mobile-nav-link" data-nav-section="faq">FAQ</a>
+          <a href="#bantuan" class="mobile-nav-link" data-nav-section="bantuan">Bantuan</a>
+        </nav>
+        <div class="mobile-menu-footer">
+          <a href="#" data-config-link="googleDriveProgram" target="_blank" rel="noopener noreferrer" class="btn btn-slate btn-block">
+            <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3.5 5.5A1.5 1.5 0 0 1 5 4h3.38a1.5 1.5 0 0 1 1.06.44l1.12 1.12c.28.28.66.44 1.06.44H15a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 15 16H5a1.5 1.5 0 0 1-1.5-1.5v-9Z" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <span>Akses File Program (Google Drive)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================================================================== -->
+    <!-- SECTION 01 — HERO / BERANDA                                        -->
+    <!-- ================================================================== -->
+    <section id="beranda" class="hero-section" data-section>
+      <div class="container">
+        <div class="hero-header">
+          <div class="hero-badges">
+            <span class="badge badge-dark">
+              <span class="badge-dot" aria-hidden="true"></span>
+              PORTAL RESMI PENULIS
+            </span>
+            <span class="badge badge-slate">INKVENTURE S01</span>
+          </div>
+
+          <h1 class="hero-title">Selamat Tinggal Luka, Halaman Baru di 2027.</h1>
+          <p class="hero-description">
+            Seluruh panduan dan informasi yang kamu butuhkan selama mengikuti INKVENTURE S01 tersedia di satu tempat. Mulai dari panduan menulis, pengumpulan naskah, proses penerbitan, hingga penjualan buku.
+          </p>
+        </div>
+
+        <!-- Program Summary Strip -->
+        <div class="hero-meta-grid" aria-label="Ringkasan identitas program">
+          <div class="hero-meta-item">
+            <span class="meta-label">Program</span>
+            <strong class="meta-value">Penerbitan Buku Antologi</strong>
+          </div>
+          <div class="hero-meta-item">
+            <span class="meta-label">Penyelenggara</span>
+            <strong class="meta-value">Ranah Menulis</strong>
+          </div>
+          <div class="hero-meta-item">
+            <span class="meta-label">Penerbit Resmi</span>
+            <strong class="meta-value">Ranah Menulis</strong>
+          </div>
+          <div class="hero-meta-item hero-meta-highlight">
+            <span class="meta-label">Deadline Naskah</span>
+            <strong class="meta-value" data-bind="deadlineNaskah">27 Januari 2027</strong>
+          </div>
+        </div>
+
+        <!-- Quick Navigation Directory -->
+        <div class="hero-directory">
+          <div class="hero-directory-head">
+            <span class="directory-label">Navigasi Cepat Panduan Peserta</span>
+            <a href="#" data-config-link="googleDriveProgram" target="_blank" rel="noopener noreferrer" class="text-link">
+              <span>Buka Google Drive Program</span>
+              <svg class="icon-xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5 11.5 4.5M11.5 4.5H5.5M11.5 4.5v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="directory-grid">
+            <a href="#jenis-tulisan" class="directory-card">
+              <span class="directory-num">01</span>
+              <span class="directory-title">Jenis &amp; Tema Tulisan</span>
+              <span class="directory-desc">Pilih kategori naskah dan arah eksplorasi cerita.</span>
+            </a>
+            <a href="#roadmap" class="directory-card">
+              <span class="directory-num">02</span>
+              <span class="directory-title">Roadmap &amp; Format DOCX</span>
+              <span class="directory-desc">Ikuti 9 tahap menulis, contoh, dan template resmi.</span>
+            </a>
+            <a href="#timeline" class="directory-card">
+              <span class="directory-num">03</span>
+              <span class="directory-title">Timeline Program</span>
+              <span class="directory-desc">Catat 6 tahap jadwal resmi hingga pengiriman buku.</span>
+            </a>
+            <a href="#paket" class="directory-card">
+              <span class="directory-num">04</span>
+              <span class="directory-title">Harga, Royalti &amp; Award</span>
+              <span class="directory-desc">Skema fee 5–25%, paket buku, dan apresiasi penulis.</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 02 — JENIS TULISAN                                         -->
+    <!-- ================================================================== -->
+    <section id="jenis-tulisan" class="section section-alt" data-section>
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-eyebrow">02 • Kategori Naskah</span>
+            <h2 class="section-title">Tuliskan Ceritamu dengan Caramu.</h2>
+            <p class="section-subtitle">
+              Pilih salah satu dari dua jenis tulisan berikut yang paling nyaman untuk menyampaikan ceritamu.
+            </p>
+          </div>
+          <div>
+            <a href="#" data-config-link="contohNaskah" target="_blank" rel="noopener noreferrer" class="btn btn-slate">
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 3.5h5.5L15.5 7.5v8A1.5 1.5 0 0 1 14 17H6a1.5 1.5 0 0 1-1.5-1.5v-10.5A1.5 1.5 0 0 1 6 3.5Z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M7.5 10.5h5M7.5 13.5h3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <span>Lihat Contoh Naskah</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="writing-types-grid">
+          <!-- Jenis Tulisan 1: Quotes & Penjelasan -->
+          <article class="type-card">
+            <div class="type-card-top">
+              <span class="badge badge-slate">Kategori 01</span>
+              <span class="type-tag">Reflektif &amp; Padat</span>
+            </div>
+            <h3 class="type-title">Quotes &amp; Penjelasan</h3>
+            <p class="type-desc">
+              Diawali satu kalimat kutipan orisinal karya sendiri, lalu dilanjutkan dengan penjelasan atau refleksi makna di baliknya.
+            </p>
+            <ul class="clean-list">
+              <li>Berisi <strong>1 quote orisinal</strong> + <strong>penjelasan reflektif</strong> + <strong>Tentang Penulis</strong>.</li>
+              <li>Cocok untuk tulisan yang padat dan berfokus pada satu pesan inti.</li>
+            </ul>
+          </article>
+
+          <!-- Jenis Tulisan 2: Judul & Naskah Panjang -->
+          <article class="type-card">
+            <div class="type-card-top">
+              <span class="badge badge-dark">Kategori 02</span>
+              <span class="type-tag">Naratif &amp; Mengalir</span>
+            </div>
+            <h3 class="type-title">Judul &amp; Naskah Panjang</h3>
+            <p class="type-desc">
+              Berbentuk cerita pengalaman pribadi, kisah nyata yang disamarkan, refleksi diri, atau tulisan inspiratif secara utuh dan mengalir.
+            </p>
+            <ul class="clean-list">
+              <li>Berisi <strong>1 judul naskah</strong> + <strong>isi cerita utuh</strong> + <strong>Tentang Penulis</strong>.</li>
+              <li>Cocok untuk bercerita secara lebih mendalam dari awal hingga penutup.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 03 — TEMA BUKU                                             -->
+    <!-- ================================================================== -->
+    <section id="tema" class="section" data-section>
+      <div class="container">
+        <div class="theme-showcase">
+          <div class="theme-showcase-main">
+            <span class="section-eyebrow">03 • Tema Besar Buku Antologi</span>
+            <h2 class="theme-main-title">Selamat Tinggal Luka, Halaman Baru di 2027.</h2>
+            <p class="theme-main-desc">
+              Setiap orang memiliki cerita yang tidak selalu mudah diceritakan. Tentang kehilangan, kecewa, penyesalan, penerimaan, dan keberanian untuk kembali melangkah. Melalui buku ini, setiap penulis diajak mengabadikan perjalanan meninggalkan luka dan menyambut halaman baru di tahun 2027.
+            </p>
+          </div>
+
+          <div class="theme-inspiration-block">
+            <div class="theme-inspiration-header">
+              <h3 class="subsection-title">Inspirasi Eksplorasi Tulisan</h3>
+              <span class="badge badge-light">Inspirasi • Bukan Tema Wajib</span>
+            </div>
+
+            <div class="inspiration-grid">
+              <div class="inspiration-item">
+                <span class="inspiration-num">01</span>
+                <p class="inspiration-text">Luka yang akhirnya berani dilepaskan.</p>
+              </div>
+              <div class="inspiration-item">
+                <span class="inspiration-num">02</span>
+                <p class="inspiration-text">Perpisahan dan kehilangan.</p>
+              </div>
+              <div class="inspiration-item">
+                <span class="inspiration-num">03</span>
+                <p class="inspiration-text">Memaafkan diri sendiri.</p>
+              </div>
+              <div class="inspiration-item">
+                <span class="inspiration-num">04</span>
+                <p class="inspiration-text">Berdamai dengan masa lalu.</p>
+              </div>
+              <div class="inspiration-item">
+                <span class="inspiration-num">05</span>
+                <p class="inspiration-text">Belajar menerima kenyataan.</p>
+              </div>
+              <div class="inspiration-item">
+                <span class="inspiration-num">06</span>
+                <p class="inspiration-text">Memulai kembali setelah masa sulit.</p>
+              </div>
+              <div class="inspiration-item inspiration-item-wide">
+                <span class="inspiration-num">07</span>
+                <p class="inspiration-text">Harapan dan kehidupan baru di 2027.</p>
+              </div>
+            </div>
+
+            <div class="theme-note">
+              <strong>Catatan Kreatif:</strong> Peserta bebas mengembangkan cerita dengan sudut pandang masing-masing selama tetap relevan dengan tema utama buku.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 04 — ROADMAP MENULIS                                       -->
+    <!-- ================================================================== -->
+    <section id="roadmap" class="section section-alt" data-section>
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-eyebrow">04 • Panduan Tahapan Menulis</span>
+            <h2 class="section-title">Dari Ide Menjadi Naskah.</h2>
+            <p class="section-subtitle">
+              Ikuti 9 tahapan berikut sesuai ritme menulismu sendiri. Tandai setiap tahap untuk memantau progres penyelesaian naskahmu hingga siap dikirim sebelum 27 Januari 2027.
+            </p>
+          </div>
+
+          <!-- Interactive Progress Widget -->
+          <div class="progress-widget" aria-live="polite">
+            <div class="progress-widget-top">
+              <span class="progress-widget-label">Progres Menulismu</span>
+              <strong class="progress-widget-count num" id="roadmap-progress-text">0 / 9 Selesai</strong>
+            </div>
+            <div class="progress-bar-outer" role="progressbar" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" id="roadmap-progressbar">
+              <div class="progress-bar-inner" id="roadmap-progress-fill" style="width: 0%;"></div>
+            </div>
+            <div class="progress-widget-actions">
+              <span class="progress-saved-hint">Tersimpan otomatis di perangkat ini</span>
+              <button type="button" class="text-btn" id="roadmap-reset-btn">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9 Step Interactive Checklist Roadmap -->
+        <ol class="roadmap-list" id="roadmap-checklist">
+          <li class="roadmap-card" data-step-id="step-1">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-1">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 01</span>
+                <span class="roadmap-step-title">Memahami tema buku</span>
+                <span class="roadmap-step-desc">Hayati pesan utama “Selamat Tinggal Luka, Halaman Baru di 2027” agar tulisan memiliki benang merah yang kuat.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-2">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-2">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 02</span>
+                <span class="roadmap-step-title">Menentukan ide dan sudut pandang</span>
+                <span class="roadmap-step-desc">Pilih kategori tulisan (Quotes &amp; Penjelasan atau Judul &amp; Naskah Panjang) serta satu pengalaman atau gagasan paling jujur.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-3">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-3">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 03</span>
+                <span class="roadmap-step-title">Membuat kerangka tulisan</span>
+                <span class="roadmap-step-desc">Susun poin pembuka, bagian inti yang ingin diceritakan, titik refleksi, hingga kalimat penutup agar alur tidak melebar.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-4">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-4">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 04</span>
+                <span class="roadmap-step-title">Menulis draft pertama</span>
+                <span class="roadmap-step-desc">Tuangkan seluruh cerita pada template DOCX tanpa terlalu sering menghapus kalimat di tengah jalan.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-5">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-5">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 05</span>
+                <span class="roadmap-step-title">Mengembangkan dan memperkuat isi</span>
+                <span class="roadmap-step-desc">Perdalam bagian refleksi dan transisi emosi supaya pembaca dapat merasakan perjalanan menuju halaman barumu.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-6">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-6">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 06</span>
+                <span class="roadmap-step-title">Melakukan self-editing</span>
+                <span class="roadmap-step-desc">Rapikan ejaan, tanda baca, kalimat yang berulang, serta kejelasan paragraf dari awal hingga akhir.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-7">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-7">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 07</span>
+                <span class="roadmap-step-title">Membaca ulang naskah</span>
+                <span class="roadmap-step-desc">Istirahatkan naskah sejenak lalu baca kembali secara menyeluruh untuk memastikan suara tulisan tetap jujur dan nyaman dibaca.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-8">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-8">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 08</span>
+                <span class="roadmap-step-title">Memastikan format dan ketentuan</span>
+                <span class="roadmap-step-desc">Periksa panjang 3–10 halaman, kelengkapan biodata Tentang Penulis, format file DOCX, dan penamaan file.</span>
+              </span>
+            </label>
+          </li>
+
+          <li class="roadmap-card" data-step-id="step-9">
+            <label class="roadmap-check-label">
+              <input type="checkbox" class="roadmap-checkbox" value="step-9">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="roadmap-step-content">
+                <span class="roadmap-step-meta">Tahap 09 • Final</span>
+                <span class="roadmap-step-title">Mengirimkan naskah final</span>
+                <span class="roadmap-step-desc">Kirim naskah finalmu melalui kanal pengumpulan resmi paling lambat pada 27 Januari 2027.</span>
+              </span>
+            </label>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 05 — FORMAT NASKAH                                         -->
+    <!-- ================================================================== -->
+    <section id="format" class="section" data-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">05 • Standar Dokumen</span>
+          <h2 class="section-title">Pastikan Naskahmu Siap Dikirim.</h2>
+          <p class="section-subtitle">
+            Ikuti ketentuan dokumen di bawah ini dan gunakan file template resmi agar naskahmu siap langsung diproses oleh tim editorial dan tata letak.
+          </p>
+        </div>
+
+        <div class="format-layout">
+          <!-- Left Column: Spesifikasi Teknis Dokumen -->
+          <div class="format-specs-panel">
+            <!-- Technical Specs Area -->
+            <div class="admin-specs-block admin-specs-block-top">
+              <div class="admin-specs-head">
+                <h3 class="panel-title">Spesifikasi Teknis Dokumen</h3>
+                <span class="admin-specs-note">Standar baku INKVENTURE S01</span>
+              </div>
+              <dl class="admin-specs-list" id="technical-specs-list"></dl>
+            </div>
+
+            <!-- File Naming Box -->
+            <div class="naming-box">
+              <div class="naming-box-header">
+                <span class="naming-label">Format Penamaan File (Ketentuan Admin)</span>
+                <button type="button" class="copy-btn" id="copy-naming-btn" aria-label="Salin format nama file">
+                  <span>Salin Format</span>
+                </button>
+              </div>
+              <code class="naming-code" id="spec-file-naming">NAMA PENULIS_JUDUL NASKAH.docx</code>
+            </div>
+
+            <!-- Web-App Ranah Menulis Recommendation -->
+            <div class="webapp-recommend-box">
+              <div class="webapp-recommend-text">
+                <strong>Disarankan Menulis di Web-App Ranah Menulis</strong>
+                <p>Kamu disarankan menyusun naskah langsung melalui Web-App Ranah Menulis agar proses menulis lebih praktis dan terarah.</p>
+              </div>
+              <a href="https://ranahmenulis.com" data-config-link="webAppRanahMenulis" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">
+                <span>ranahmenulis.com</span>
+                <svg class="icon-xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5 11.5 4.5M11.5 4.5H5.5M11.5 4.5v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Submit Manuscript CTA -->
+            <div class="submit-cta-wrap">
+              <a href="https://drive.google.com/drive/folders/1orQdfe1aVpl1q3QvDgeXkjOmkL-ScDg-?usp=sharing" data-config-link="kumpulkanTulisan" target="_blank" rel="noopener noreferrer" class="btn btn-slate btn-lg btn-block">
+                <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 13.5V5m0 0L6.75 8.25M10 5l3.25 3.25M4 14.5v1A1.5 1.5 0 0 0 5.5 17h9a1.5 1.5 0 0 0 1.5-1.5v-1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Kumpulkan Tulisan</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Pre-Submission Interactive Checklist -->
+          <aside class="presubmit-panel" aria-labelledby="presubmit-heading">
+            <div class="presubmit-header">
+              <div>
+                <span class="badge badge-slate">Verifikasi Mandiri</span>
+                <h3 class="panel-title" id="presubmit-heading">Checklist Sebelum Mengirim</h3>
+              </div>
+              <span class="presubmit-counter num" id="presubmit-count">0 / 6</span>
+            </div>
+            <p class="presubmit-desc">
+              Pastikan keenam poin berikut sudah dicentang sebelum kamu mengumpulkan file naskah ke panitia:
+            </p>
+
+            <div class="presubmit-list" id="presubmit-checklist">
+              <label class="check-row">
+                <input type="checkbox" class="presubmit-checkbox" value="chk-1">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-row-text">Naskah sudah selesai secara utuh (termasuk Tentang Penulis).</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="presubmit-checkbox" value="chk-2">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-row-text">Jumlah halaman sesuai ketentuan (<strong class="num">3–10 halaman</strong>).</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="presubmit-checkbox" value="chk-3">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-row-text">Format file wajib <strong>DOCX (.docx)</strong>, bukan PDF, dengan font Times New Roman 12 pt &amp; spasi 1,5.</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="presubmit-checkbox" value="chk-4">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-row-text">Sudah diperiksa ulang (bebas salah ketik dan kalimat rancu).</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="presubmit-checkbox" value="chk-5">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-row-text">Tidak mengandung plagiarisme atau pelanggaran hak cipta.</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="presubmit-checkbox" value="chk-6">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-row-text">File sudah diberi nama dengan benar sesuai format admin.</span>
+              </label>
+            </div>
+
+            <div class="presubmit-status" id="presubmit-status" aria-live="polite">
+              Centang seluruh poin di atas untuk memastikan naskahmu benar-benar siap dikirim.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 06 — ORISINALITAS DAN ETIKA PENULISAN                      -->
+    <!-- ================================================================== -->
+    <section id="etika" class="section section-alt" data-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">06 • Integritas &amp; Hak Karya</span>
+          <h2 class="section-title">Karya yang Baik Dimulai dari Kejujuran.</h2>
+          <p class="section-subtitle">
+            Setiap tulisan di dalam buku antologi ini mewakili suara tulus penulisnya. Pahami batas etika, aturan penggunaan AI, dan ketentuan hak cipta berikut.
+          </p>
+        </div>
+
+        <div class="ethics-grid">
+          <article class="ethics-card">
+            <h3 class="ethics-title">1. Keaslian &amp; Larangan Plagiarisme</h3>
+            <p class="ethics-desc">
+              Karya wajib merupakan hasil pemikiran, pengalaman, dan kreativitas penulis sendiri. Dilarang menyalin, menerjemahkan tanpa izin, atau memodifikasi tulisan orang lain lalu mengklaimnya sebagai karya pribadi.
+            </p>
+          </article>
+
+          <article class="ethics-card">
+            <h3 class="ethics-title">2. Ketentuan Penggunaan AI</h3>
+            <p class="ethics-desc">
+              Penggunaan AI wajib mengikuti ketentuan panitia: AI hanya diperbolehkan sebagai asisten pendukung (brainstorming ide, menyusun kerangka kasar, atau memeriksa salah ketik/proofreading). AI <strong>dilarang</strong> digunakan untuk menghasilkan keseluruhan naskah utama.
+            </p>
+          </article>
+
+          <article class="ethics-card">
+            <h3 class="ethics-title">3. Perlindungan Privasi Pihak Lain</h3>
+            <p class="ethics-desc">
+              Apabila mengangkat kisah nyata yang melibatkan orang lain, samarkan nama lengkap, lokasi spesifik, instansi, atau identitas pribadi tanpa izin agar tidak melanggar privasi pihak mana pun.
+            </p>
+          </article>
+
+          <article class="ethics-card">
+            <h3 class="ethics-title">4. Kepatuhan Hukum &amp; Etika Konten</h3>
+            <p class="ethics-desc">
+              Naskah tidak boleh memuat fitnah, pencemaran nama baik individu/lembaga nyata, ujaran kebencian (SARA), konten pornografi/eksplisit, maupun materi lain yang melanggar hukum dan merugikan pihak lain.
+            </p>
+          </article>
+        </div>
+
+        <!-- Copyright & Non-Exclusive License Callout -->
+        <div class="license-banner">
+          <div class="license-col">
+            <span class="badge badge-dark">Hak Cipta Penulis</span>
+            <h3 class="license-heading">Hak Cipta Tetap Milik Penulis</h3>
+            <p class="license-text">
+              Hak cipta moral dan intelektual atas masing-masing naskah tetap menjadi milik penulis sepenuhnya.
+            </p>
+          </div>
+          <div class="license-divider" aria-hidden="true"></div>
+          <div class="license-col">
+            <span class="badge badge-slate">Lisensi Penerbitan</span>
+            <h3 class="license-heading">Lisensi Non-Eksklusif Ranah Menulis</h3>
+            <p class="license-text">
+              Dengan mengirimkan naskah pada INKVENTURE S01, penulis memberikan <strong>lisensi non-eksklusif</strong> kepada <strong>Ranah Menulis</strong> untuk menerbitkan, mencetak, mendistribusikan, dan mempromosikan buku antologi ini.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 07 — TIMELINE PROGRAM                                      -->
+    <!-- ================================================================== -->
+    <section id="timeline" class="section" data-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">07 • Jadwal Pelaksanaan</span>
+          <h2 class="section-title">Catat Setiap Tahap Perjalananmu.</h2>
+          <p class="section-subtitle">
+            Enam tahap terstruktur dari pendaftaran hingga buku sampai di tanganmu.
+          </p>
+        </div>
+
+        <!-- Vertical Timeline rendered from PORTAL_CONFIG.timeline -->
+        <ol class="v-timeline" id="timeline-container" aria-label="Timeline program INKVENTURE S01"></ol>
+
+        <div class="callout-box callout-neutral">
+          <div class="callout-content">
+            <p class="callout-text">
+              <strong>Catatan Jadwal:</strong> Jadwal dapat mengalami penyesuaian apabila terdapat kendala teknis atau produksi. Setiap perubahan akan diumumkan melalui kanal informasi resmi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 08 — HARGA BUKU, ROYALTI, DAN BIAYA                        -->
+    <!-- ================================================================== -->
+    <section id="paket" class="section section-alt" data-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">08 • Transaksi, Hak Penulis &amp; Benefit</span>
+          <h2 class="section-title">Karyamu Terbit, Penjualanmu Berpeluang Menghasilkan.</h2>
+          <p class="section-subtitle">
+            Rincian transparan mengenai harga jual ke pembaca, harga khusus ke penulis, skema pelunasan DP, sistem royalti bertingkat, bonus penjualan, paket pemesanan, serta biaya pengiriman.
+          </p>
+        </div>
+
+        <!-- A. HARGA BUKU & SKEMA PEMBAYARAN PESERTA -->
+        <div class="finance-block">
+          <div class="subblock-header">
+            <span class="subblock-tag">A</span>
+            <h3 class="subsection-title">Harga Buku &amp; Skema Pembayaran Peserta</h3>
+          </div>
+
+          <div class="price-overview-grid">
+            <div class="price-stat-card price-stat-primary">
+              <span class="price-stat-label">Harga Jual ke Pembaca</span>
+              <strong class="price-stat-value num">Rp84.900</strong>
+              <span class="price-stat-unit">Harga resmi ritel per eksemplar</span>
+            </div>
+            <div class="price-stat-card">
+              <span class="price-stat-label">Harga Jual ke Penulis</span>
+              <strong class="price-stat-value num">Rp63.675 – Rp80.655</strong>
+              <span class="price-stat-unit">Rp84.900 dikurangi fee 5%–25% sesuai jumlah pesanan</span>
+            </div>
+            <div class="price-stat-card">
+              <span class="price-stat-label">Pembayaran DP Peserta</span>
+              <strong class="price-stat-value num">Rp35.000</strong>
+              <span class="price-stat-unit">Bagian dari harga buku (memotong sisa pelunasan)</span>
+            </div>
+          </div>
+
+          <div class="callout-box callout-slate">
+            <div class="callout-content">
+              <p class="callout-text">
+                <strong>Keterangan Harga:</strong> <strong class="num">Rp84.900</strong> adalah <strong>harga jual resmi ke pembaca</strong>. Adapun <strong>harga jual ke penulis</strong> adalah harga yang sudah dikurangi fee/royalti sesuai jumlah buku yang dipesan. DP sebesar <strong class="num">Rp35.000</strong> merupakan bagian dari harga buku, bukan biaya tambahan.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- B & C. SISTEM ROYALTI BERTINGKAT + BONUS SETIAP TINGKATAN -->
+        <div class="finance-block">
+          <div class="subblock-header">
+            <span class="subblock-tag">B &amp; C</span>
+            <h3 class="subsection-title">Sistem Royalti Bertingkat &amp; Bonus Setiap Tingkatan</h3>
+          </div>
+          <p class="subblock-desc">
+            Fee/royalti dihitung dari harga jual ke pembaca (<strong class="num">Rp84.900</strong>) berdasarkan jumlah buku yang dipesan/dijual penulis:
+            <strong class="formula-pill num">Fee per Buku = Persentase Fee × Rp84.900</strong>
+          </p>
+
+          <!-- Responsive Table for Royalty & Bonuses -->
+          <div class="table-card" role="region" aria-label="Tabel Sistem Royalti dan Bonus Bertingkat" tabindex="0">
+            <table class="portal-table">
+              <thead>
+                <tr>
+                  <th scope="col">Tingkatan</th>
+                  <th scope="col">Jumlah Buku</th>
+                  <th scope="col" class="text-right">Fee / Royalti</th>
+                  <th scope="col" class="text-right">Nilai Fee / Buku</th>
+                  <th scope="col" class="text-right">Harga ke Penulis</th>
+                  <th scope="col">Bonus Setiap Tingkatan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Tingkatan"><span class="badge badge-light">Tingkat 1</span></td>
+                  <td data-label="Jumlah Buku" class="num">1–5 buku</td>
+                  <td data-label="Fee / Royalti" class="text-right num">5%</td>
+                  <td data-label="Nilai Fee / Buku" class="text-right num">Rp4.245</td>
+                  <td data-label="Harga ke Penulis" class="text-right num">Rp80.655</td>
+                  <td data-label="Bonus Tingkatan">Sertifikat digital dan bookmark</td>
+                </tr>
+                <tr>
+                  <td data-label="Tingkatan"><span class="badge badge-slate">Tingkat 2</span></td>
+                  <td data-label="Jumlah Buku" class="num">6–12 buku</td>
+                  <td data-label="Fee / Royalti" class="text-right num">10%</td>
+                  <td data-label="Nilai Fee / Buku" class="text-right num">Rp8.490</td>
+                  <td data-label="Harga ke Penulis" class="text-right num">Rp76.410</td>
+                  <td data-label="Bonus Tingkatan"><strong>Gratis 1 buku</strong>, sertifikat digital, bookmark, gantungan kunci, dan foto quotes</td>
+                </tr>
+                <tr>
+                  <td data-label="Tingkatan"><span class="badge badge-slate">Tingkat 3</span></td>
+                  <td data-label="Jumlah Buku" class="num">13–25 buku</td>
+                  <td data-label="Fee / Royalti" class="text-right num">15%</td>
+                  <td data-label="Nilai Fee / Buku" class="text-right num">Rp12.735</td>
+                  <td data-label="Harga ke Penulis" class="text-right num">Rp72.165</td>
+                  <td data-label="Bonus Tingkatan"><strong>Gratis 2 buku</strong> dan seluruh bonus tingkat sebelumnya (sertifikat digital, bookmark, gantungan kunci, foto quotes)</td>
+                </tr>
+                <tr>
+                  <td data-label="Tingkatan"><span class="badge badge-slate">Tingkat 4</span></td>
+                  <td data-label="Jumlah Buku" class="num">26–54 buku</td>
+                  <td data-label="Fee / Royalti" class="text-right num">20%</td>
+                  <td data-label="Nilai Fee / Buku" class="text-right num">Rp16.980</td>
+                  <td data-label="Harga ke Penulis" class="text-right num">Rp67.920</td>
+                  <td data-label="Bonus Tingkatan"><strong>Gratis 3 buku</strong> dan seluruh bonus tingkat sebelumnya (sertifikat digital, bookmark, gantungan kunci, foto quotes)</td>
+                </tr>
+                <tr class="table-row-emphasis">
+                  <td data-label="Tingkatan"><span class="badge badge-dark">Tingkat 5</span></td>
+                  <td data-label="Jumlah Buku" class="num">55 buku ke atas</td>
+                  <td data-label="Fee / Royalti" class="text-right num">25%</td>
+                  <td data-label="Nilai Fee / Buku" class="text-right num">Rp21.225</td>
+                  <td data-label="Harga ke Penulis" class="text-right num">Rp63.675</td>
+                  <td data-label="Bonus Tingkatan"><strong>Gratis 4 buku</strong> dan seluruh bonus tingkat sebelumnya (sertifikat digital, bookmark, gantungan kunci, serta foto quotes)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Interactive Royalty Illustration / Simulator -->
+          <div class="simulator-card" aria-labelledby="simulator-title">
+            <div class="simulator-left">
+              <div class="simulator-head">
+                <span class="badge badge-slate">Ilustrasi Potensi Royalti</span>
+                <h4 class="simulator-title" id="simulator-title">Simulasi Perhitungan Fee &amp; Harga Penulis</h4>
+                <p class="simulator-desc">
+                  Geser atau pilih jumlah buku yang dipesan/dijual untuk melihat potongan fee, harga jual ke penulis, estimasi total royalti, dan bonus gratis buku.
+                </p>
+              </div>
+
+              <div class="simulator-controls">
+                <div class="simulator-input-row">
+                  <label for="royalty-qty-range" class="simulator-label">Jumlah Buku Dipesan / Terjual:</label>
+                  <div class="simulator-qty-box">
+                    <input type="number" id="royalty-qty-input" class="qty-number-input num" min="1" max="200" value="10" aria-label="Masukkan jumlah buku terjual">
+                    <span class="qty-unit">buku</span>
+                  </div>
+                </div>
+                <input type="range" id="royalty-qty-range" class="qty-slider" min="1" max="75" value="10">
+                <div class="simulator-presets" aria-label="Contoh jumlah buku cepat">
+                  <button type="button" class="preset-btn num" data-preset-qty="3">3 buku</button>
+                  <button type="button" class="preset-btn is-active num" data-preset-qty="10">10 buku</button>
+                  <button type="button" class="preset-btn num" data-preset-qty="18">18 buku</button>
+                  <button type="button" class="preset-btn num" data-preset-qty="30">30 buku</button>
+                  <button type="button" class="preset-btn num" data-preset-qty="55">55 buku</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="simulator-right" aria-live="polite">
+              <div class="sim-result-top">
+                <span class="sim-tier-badge" id="sim-tier-name">Tingkat 2 (6–12 Buku)</span>
+                <span class="sim-rate num" id="sim-tier-rate">Fee 10%</span>
+              </div>
+              <div class="sim-total-block">
+                <span class="sim-total-label">Estimasi Total Fee / Royalti</span>
+                <strong class="sim-total-value num" id="sim-total-royalty">Rp84.900</strong>
+                <span class="sim-formula-detail num" id="sim-formula-breakdown">10 buku × Rp8.490 • Harga ke penulis: Rp76.410/buku</span>
+              </div>
+              <div class="sim-bonus-block">
+                <span class="sim-bonus-label">Bonus Tingkatan yang Didapat:</span>
+                <p class="sim-bonus-text" id="sim-tier-bonus">Gratis 1 buku, sertifikat digital, bookmark, gantungan kunci, dan foto quotes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- D. PAKET PEMESANAN DAN BENEFIT -->
+        <div class="finance-block">
+          <div class="subblock-header">
+            <span class="subblock-tag">D</span>
+            <h3 class="subsection-title">Paket Pemesanan dan Benefit Cover Depan</h3>
+          </div>
+          <p class="subblock-desc">
+            Seluruh penulis tetap tercantum sebagai kontributor resmi di dalam buku. Benefit <strong>nama penulis di cover depan</strong> diberikan khusus sesuai kategori pemesanan berikut (bonus &amp; royalti mengikuti tabel tingkatan di atas):
+          </p>
+
+          <div class="packages-grid">
+            <article class="package-card">
+              <div class="package-head">
+                <span class="package-qty num">Pemesanan 1–5 Buku</span>
+                <h4 class="package-name">Paket Personal</h4>
+              </div>
+              <p class="package-focus-text">Nama penulis tercantum sebagai <strong>kontributor resmi di dalam buku</strong>.</p>
+            </article>
+
+            <article class="package-card package-card-featured">
+              <div class="package-head">
+                <div class="package-head-row">
+                  <span class="package-qty num">Pemesanan 6–11 Buku</span>
+                  <span class="badge badge-slate">Cover Depan</span>
+                </div>
+                <h4 class="package-name">Paket Penulis</h4>
+              </div>
+              <p class="package-focus-text"><strong>Nama penulis tercantum pada cover depan buku</strong> sekaligus kontributor di dalam buku.</p>
+            </article>
+
+            <article class="package-card package-card-featured">
+              <div class="package-head">
+                <div class="package-head-row">
+                  <span class="package-qty num">Pemesanan 12 Buku ke Atas</span>
+                  <span class="badge badge-dark">Cover Depan</span>
+                </div>
+                <h4 class="package-name">Paket Koleksi</h4>
+              </div>
+              <p class="package-focus-text"><strong>Nama penulis tercantum pada cover depan buku</strong> sekaligus kontributor di dalam buku, dengan potensi royalti &amp; bonus maksimal.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- E & F. RINCIAN BIAYA TAMBAHAN & KETENTUAN PEMBAYARAN -->
+        <div class="finance-split">
+          <!-- E. Biaya Tambahan -->
+          <div class="finance-subpanel">
+            <div class="subblock-header">
+              <span class="subblock-tag">E</span>
+              <h3 class="subsection-title">Rincian Biaya Tambahan</h3>
+            </div>
+
+            <div class="table-card">
+              <table class="portal-table portal-table-compact">
+                <thead>
+                  <tr>
+                    <th scope="col">Komponen</th>
+                    <th scope="col" class="text-right">Biaya</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Komponen">Biaya admin</td>
+                    <td data-label="Biaya" class="text-right num">Rp900 / transaksi</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Komponen">Packing 1 buku</td>
+                    <td data-label="Biaya" class="text-right num">Rp3.000 / pengiriman</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Komponen">Packing lebih dari 1 buku</td>
+                    <td data-label="Biaya" class="text-right num">Rp5.000 / pengiriman</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Komponen">Ongkos kirim</td>
+                    <td data-label="Biaya" class="text-right num">Sesuai alamat tujuan</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small-note">
+              <strong>Catatan:</strong> Biaya packing berlaku per paket kiriman, bukan per buku.
+            </p>
+          </div>
+
+          <!-- F. Ketentuan Pembayaran -->
+          <div class="finance-subpanel">
+            <div class="subblock-header">
+              <span class="subblock-tag">F</span>
+              <h3 class="subsection-title">Ketentuan Pembayaran</h3>
+            </div>
+
+            <div class="payment-terms-card">
+              <ul class="clean-list">
+                <li><strong>DP &amp; Pelunasan:</strong> DP (<strong class="num">Rp35.000</strong>) dibayarkan di awal sebagai bagian dari harga buku; sisa pelunasan disesuaikan dengan total pesanan buku dan potongan fee penulis (5%–25%) pada periode pelunasan resmi INKVENTURE S01.</li>
+                <li><strong>Konfirmasi Pembayaran:</strong> Wajib menyertakan bukti transaksi sah melalui kanal konfirmasi admin agar tercatat dalam rekapitulasi.</li>
+                <li><strong>Keterlambatan:</strong> Keterlambatan melewati jadwal resmi dapat memengaruhi pemrosesan cetak dan benefit paket; segera hubungi admin jika ada kendala.</li>
+                <li><strong>Pembatalan &amp; Refund:</strong> Seluruh pembayaran DP maupun pelunasan bersifat <strong>non-refundable</strong> apabila peserta mengundurkan diri, karena langsung dialokasikan untuk slot penerbitan dan produksi.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 09 — READER REACH AWARD                                    -->
+    <!-- ================================================================== -->
+    <section id="award" class="section" data-section>
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-eyebrow">09 • Reader Reach Award — INKVENTURE S01</span>
+            <h2 class="section-title">Setiap Karya Pantas Menjangkau Lebih Banyak Pembaca.</h2>
+            <p class="section-subtitle">
+              Bentuk apresiasi resmi Ranah Menulis kepada 3 penulis INKVENTURE S01 dengan pencapaian penjualan buku tertinggi agar semangat berbagi karya semakin berdampak luas.
+            </p>
+          </div>
+
+          <div class="award-cta-box">
+            <a href="#" data-config-link="leaderboardPenjualan" class="btn btn-dark btn-lg" id="cta-leaderboard-main">
+              <span>LIHAT LEADERBOARD PENJUALAN</span>
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Award Podium Cards (Preserving official S01 / Reference prizes cleanly) -->
+        <div class="podium-grid">
+          <!-- Juara 1 -->
+          <article class="podium-card podium-card-first">
+            <div class="podium-top">
+              <span class="badge badge-dark">Peringkat Tertinggi</span>
+              <h3 class="podium-rank">Juara 1</h3>
+            </div>
+            <ul class="podium-prizes">
+              <li>
+                <span class="prize-label">Hadiah Utama</span>
+                <strong class="prize-value num">Voucher Badal Umrah Rp1.000.000</strong>
+              </li>
+              <li>
+                <span class="prize-label">Apresiasi Buku</span>
+                <strong class="prize-value num">4 Buku Gratis</strong>
+              </li>
+              <li>
+                <span class="prize-label">Sertifikasi</span>
+                <strong class="prize-value">Sertifikat Khusus Juara 1</strong>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Juara 2 -->
+          <article class="podium-card">
+            <div class="podium-top">
+              <span class="badge badge-slate">Peringkat Kedua</span>
+              <h3 class="podium-rank">Juara 2</h3>
+            </div>
+            <ul class="podium-prizes">
+              <li>
+                <span class="prize-label">Hadiah Utama</span>
+                <strong class="prize-value num">Voucher Badal Umrah Rp750.000</strong>
+              </li>
+              <li>
+                <span class="prize-label">Apresiasi Buku</span>
+                <strong class="prize-value num">3 Buku Gratis</strong>
+              </li>
+              <li>
+                <span class="prize-label">Sertifikasi</span>
+                <strong class="prize-value">Sertifikat Khusus</strong>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Juara 3 -->
+          <article class="podium-card">
+            <div class="podium-top">
+              <span class="badge badge-light">Peringkat Ketiga</span>
+              <h3 class="podium-rank">Juara 3</h3>
+            </div>
+            <ul class="podium-prizes">
+              <li>
+                <span class="prize-label">Hadiah Utama</span>
+                <strong class="prize-value num">Voucher Badal Umrah Rp500.000</strong>
+              </li>
+              <li>
+                <span class="prize-label">Apresiasi Buku</span>
+                <strong class="prize-value num">2 Buku Gratis</strong>
+              </li>
+              <li>
+                <span class="prize-label">Sertifikasi</span>
+                <strong class="prize-value">Sertifikat Khusus</strong>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Award Rules & Transparency Info -->
+        <div class="award-info-grid">
+          <div class="award-info-item">
+            <h4 class="type-subhead">Sistem Peringkat &amp; Kriteria Penilaian</h4>
+            <p>Peringkat diurutkan secara objektif berdasarkan jumlah eksemplar penjualan buku masing-masing penulis yang telah berstatus <strong>lunas</strong> dan terverifikasi oleh admin.</p>
+          </div>
+          <div class="award-info-item">
+            <h4 class="type-subhead">Periode Perhitungan &amp; Ketentuan Peserta</h4>
+            <p>Seluruh penulis terdaftar INKVENTURE S01 otomatis tercatat sebagai peserta award. Perhitungan berlaku sepanjang periode pemesanan dan pelunasan resmi INKVENTURE S01.</p>
+          </div>
+          <div class="award-info-item">
+            <h4 class="type-subhead">Transparansi &amp; Ketentuan Hadiah</h4>
+            <p>Data penjualan direkap secara berkala melalui halaman leaderboard resmi. Voucher Badal Umrah merupakan potongan dari biaya layanan normal <span class="num">Rp3.000.000</span>, bersifat opsional, dan tidak dapat diuangkan.</p>
+          </div>
+        </div>
+
+        <div class="callout-box callout-slate award-rule-callout">
+          <div class="callout-content">
+            <p class="callout-text">
+              <strong>Ketentuan Hadiah Pemenang:</strong> Penulis yang menjadi pemenang (Juara 1, 2, atau 3) hanya menerima hadiah dari juara yang diraihnya dan <strong>tidak mendapatkan bonus tingkatan pembelian buku</strong> secara ganda.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 10 — FAQ                                                   -->
+    <!-- ================================================================== -->
+    <section id="faq" class="section section-alt" data-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">10 • Tanya Jawab</span>
+          <h2 class="section-title">Pertanyaan yang Sering Diajukan (FAQ)</h2>
+          <p class="section-subtitle">
+            Cari jawaban cepat mengenai ketentuan program, penulisan naskah, pembayaran, penerbitan, hingga sistem royalti INKVENTURE S01.
+          </p>
+        </div>
+
+        <!-- Search & Category Filter Controls -->
+        <div class="faq-controls">
+          <div class="faq-search-box">
+            <svg class="faq-search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="m17.5 17.5-3.62-3.62m1.62-4.63a6.25 6.25 0 1 1-12.5 0 6.25 6.25 0 0 1 12.5 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <input type="search" id="faq-search-input" class="faq-search-input" placeholder="Cari pertanyaan (contoh: halaman, AI, DP, royalti, cover, refund)..." aria-label="Cari pertanyaan di FAQ">
+            <button type="button" class="faq-clear-btn" id="faq-clear-btn" hidden aria-label="Bersihkan pencarian">Reset</button>
+          </div>
+
+          <div class="filter-pills" id="faq-category-filters" role="tablist" aria-label="Kategori FAQ">
+            <button type="button" class="filter-pill is-active" data-faq-cat="Tentang Program">Tentang Program</button>
+            <button type="button" class="filter-pill" data-faq-cat="Naskah">Naskah</button>
+            <button type="button" class="filter-pill" data-faq-cat="Pembayaran">Pembayaran</button>
+            <button type="button" class="filter-pill" data-faq-cat="Penerbitan">Penerbitan</button>
+            <button type="button" class="filter-pill" data-faq-cat="Royalti dan Penjualan">Royalti &amp; Penjualan</button>
+            <button type="button" class="filter-pill" data-faq-cat="Semua">Lihat Semua (23)</button>
+          </div>
+        </div>
+
+        <!-- FAQ Accordion Groups -->
+        <div class="faq-groups" id="faq-container">
+          <!-- GROUP 1: TENTANG PROGRAM -->
+          <div class="faq-group" data-faq-group="Tentang Program">
+            <h3 class="faq-group-title">Tentang Program</h3>
+            <div class="faq-accordion-list">
+              <div class="faq-item" data-keywords="apa itu inkventure s01 program antologi ranah menulis">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apa itu INKVENTURE S01?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>INKVENTURE S01 adalah program kolaborasi penulisan dan penerbitan buku antologi resmi yang diselenggarakan dan diterbitkan oleh Ranah Menulis dengan tema besar <strong>“Selamat Tinggal Luka, Halaman Baru di 2027”</strong>.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="siapa peserta terdaftar pemula nama pena">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Siapa yang dapat mengikuti?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Portal dan rangkaian penerbitan ini dikhususkan bagi penulis yang telah resmi terdaftar sebagai peserta INKVENTURE S01 serta menyelesaikan komitmen DP awal, baik penulis pemula maupun berpengalaman. Peserta juga diperbolehkan menggunakan nama asli atau nama pena di dalam buku.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="wajib writing challenge 15 hari jadwal mandiri">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apakah wajib mengikuti challenge 15 hari?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p><strong>Tidak wajib.</strong> Peserta INKVENTURE S01 tidak diwajibkan mengikuti Writing Challenge 15 Hari. Kamu bebas mengatur waktu menulismu sendiri menggunakan panduan Roadmap 9 Tahap di portal ini selama naskah final terkumpul paling lambat pada 27 Januari 2027.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="tema tulisan bebas sudut pandang selamat tinggal luka 2027">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apakah tema tulisan bebas?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Tulisan mengikuti tema besar buku, yaitu <strong>“Selamat Tinggal Luka, Halaman Baru di 2027”</strong>. Di dalam payung tema tersebut, peserta bebas mengeksplorasi cerita, pengalaman, atau refleksi dengan sudut pandang masing-masing selama tetap relevan.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GROUP 2: NASKAH -->
+          <div class="faq-group" data-faq-group="Naskah">
+            <h3 class="faq-group-title">Naskah</h3>
+            <div class="faq-accordion-list">
+              <div class="faq-item" data-keywords="berapa jumlah halaman panjang naskah 3-10">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Berapa jumlah halaman naskah?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Panjang naskah yang dikumpulkan adalah <strong>3–10 halaman</strong> mengikuti standar dokumen (Times New Roman 12 pt, spasi 1,5, format DOCX).</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="format file docx word hp laptop teknis">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana format file?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Naskah wajib dikirim dalam format <strong>DOCX (.docx)</strong> dan <strong>tidak boleh PDF</strong>, menggunakan font <strong>Times New Roman ukuran 12 pt</strong> dengan <strong>spasi 1,5</strong>, serta diberi nama sesuai format penamaan dari admin. Kamu juga disarankan untuk menulis melalui <a href="https://ranahmenulis.com" data-config-link="webAppRanahMenulis" target="_blank" rel="noopener noreferrer" class="text-link">Web-App Ranah Menulis (ranahmenulis.com)</a>.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="cara mengirimkan submit pengumpulan deadline 27 januari 2027">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana cara mengirimkan naskah?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Setelah seluruh poin checklist terpenuhi, kirimkan dokumen DOCX final melalui kanal/formulir pengumpulan resmi yang dibagikan oleh admin program paling lambat <strong>27 Januari 2027</strong>. Pastikan naskah sudah benar-benar final karena tidak dapat diganti setelah batas pengumpulan ditutup.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="pernah dipublikasikan orisinal hak cipta terbit ulang">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apakah naskah boleh pernah dipublikasikan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Naskah harus murni karya sendiri dan tidak terikat kontrak atau lisensi eksklusif dengan penerbit maupun pihak lain. Kami sangat menyarankan naskah baru yang ditulis khusus untuk tema INKVENTURE S01; jika ragu terhadap status tulisanmu, konsultasikan terlebih dahulu kepada admin.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="boleh menggunakan ai chatgpt asisten plagiarisme">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apakah boleh menggunakan AI?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Penggunaan AI wajib mematuhi ketentuan panitia: AI hanya boleh dimanfaatkan sebagai asisten bantu (misalnya brainstorming sudut pandang, membuat kerangka, atau memeriksa typo/ejaan). Peserta <strong>dilarang</strong> menghasilkan keseluruhan isi naskah dengan AI lalu mengklaimnya sebagai tulisan pribadi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GROUP 3: PEMBAYARAN -->
+          <div class="faq-group" data-faq-group="Pembayaran">
+            <h3 class="faq-group-title">Pembayaran</h3>
+            <div class="faq-accordion-list">
+              <div class="faq-item" data-keywords="berapa harga buku resmi 84900 pembaca penulis">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Berapa harga buku?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Harga jual resmi buku ke pembaca adalah <strong>Rp84.900 per eksemplar</strong>. Adapun harga jual ke penulis adalah harga yang sudah dikurangi fee/royalti (5%–25%) sesuai jumlah buku yang dipesan.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="berapa dp 35000 sisa pelunasan">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Berapa DP?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>DP peserta adalah sebesar <strong>Rp35.000</strong>. DP ini merupakan bagian langsung dari harga buku (bukan biaya tambahan) dan akan memotong total sisa pelunasan sesuai jumlah buku yang dipesan penulis.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="kapan pelunasan jadwal pembayaran konfirmasi">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Kapan pelunasan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Pelunasan sisa pembayaran buku (setelah dikurangi DP Rp35.000 dan potongan fee sesuai jumlah pesanan) dilakukan pada periode pelunasan resmi INKVENTURE S01 yang diumumkan oleh admin di grup resmi peserta.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="biaya tambahan admin 900 packing 3000 5000 ongkir">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apakah ada biaya tambahan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Terdapat komponen biaya transaksi dan pengiriman yang transparan: biaya admin <strong>Rp900/transaksi</strong>, biaya packing <strong>Rp3.000/pengiriman</strong> (untuk 1 buku) atau <strong>Rp5.000/pengiriman</strong> (untuk lebih dari 1 buku, dihitung per paket kiriman), serta ongkos kirim ekspedisi sesuai alamat tujuan.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="apakah pembayaran dapat dikembalikan refund batal hangus">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apakah pembayaran dapat dikembalikan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p><strong>Tidak dapat dikembalikan (non-refundable).</strong> Baik DP Rp35.000 maupun pembayaran pelunasan pesanan buku bersifat final apabila peserta mengundurkan diri, karena dana dialokasikan langsung pada slot penerbitan dan produksi cetak.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GROUP 4: PENERBITAN -->
+          <div class="faq-group" data-faq-group="Penerbitan">
+            <h3 class="faq-group-title">Penerbitan</h3>
+            <div class="faq-accordion-list">
+              <div class="faq-item" data-keywords="bagaimana proses penerbitan editorial layout cover cetak">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana proses penerbitan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Setelah naskah dikumpulkan, tim Ranah Menulis menjalankan proses berurutan: pemeriksaan kelengkapan, kurasi editorial, editing dan proofreading, tata letak (layout) isi buku, desain cover, finalisasi pracetak, produksi cetak fisik, hingga pengiriman ke alamat penulis.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="apakah naskah pasti diterbitkan seleksi slot terbit">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Apakah naskah pasti diterbitkan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p><strong>Ya.</strong> Seluruh peserta terdaftar INKVENTURE S01 memiliki slot penerbitan pasti selama mengumpulkan naskah sesuai format dan batas waktu, mematuhi aturan orisinalitas/etika, serta menyelesaikan kewajiban pembayaran buku.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="kapan buku selesai dicetak jadwal produksi">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Kapan buku selesai dicetak?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Pencetakan dilaksanakan setelah tahap editing, proofreading, layout, dan finalisasi desain selesai sesuai Timeline Program INKVENTURE S01. Setiap perkembangan progres produksi akan dikabarkan secara berkala melalui kanal resmi peserta.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="bagaimana buku dikirimkan ekspedisi packing alamat">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana buku dikirimkan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Buku yang telah selesai dicetak akan dikemas menggunakan standar pengemasan aman beserta merchandise bonus yang diperoleh, kemudian dikirimkan melalui jasa ekspedisi langsung ke alamat tujuan masing-masing penulis atau pemesan.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GROUP 5: ROYALTI DAN PENJUALAN -->
+          <div class="faq-group" data-faq-group="Royalti dan Penjualan">
+            <h3 class="faq-group-title">Royalti dan Penjualan</h3>
+            <div class="faq-accordion-list">
+              <div class="faq-item" data-keywords="bagaimana sistem royalti bertingkat 5 10 15 20 25 persen">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana sistem royalti?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Sistem royalti/fee bersifat bertingkat dari harga jual ke pembaca Rp84.900 berdasarkan jumlah buku yang dipesan/dijual penulis: <strong>5% (Rp4.245/buku)</strong> untuk 1–5 buku, <strong>10% (Rp8.490/buku)</strong> untuk 6–12 buku, <strong>15% (Rp12.735/buku)</strong> untuk 13–25 buku, <strong>20% (Rp16.980/buku)</strong> untuk 26–54 buku, dan <strong>25% (Rp21.225/buku)</strong> untuk 55 buku ke atas. Harga jual ke penulis adalah Rp84.900 dikurangi fee tersebut.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="cara menghitung penjualan rumus lunas">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana cara menghitung penjualan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Penjualan dihitung dari akumulasi eksemplar buku yang dipesan atas nama penulis terkait dan telah berstatus lunas pada periode pemesanan resmi. Nilai fee dihitung menggunakan rumus <strong>Persentase Fee Tingkatan × Rp84.900 × Jumlah Buku</strong>.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="kapan royalti dibayarkan pencairan jadwal">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Kapan royalti dibayarkan?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Perhitungan dan mekanisme penyelesaian royalti dilakukan setelah periode pelunasan pesanan buku ditutup serta seluruh data transaksi penulis selesai diverifikasi oleh admin keuangan program sesuai jadwal resmi INKVENTURE S01.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="bagaimana mengikuti leaderboard reader reach award juara">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana mengikuti leaderboard?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Tidak perlu pendaftaran tambahan. Seluruh penulis terdaftar INKVENTURE S01 otomatis masuk dalam perhitungan Reader Reach Award dan setiap penjualan buku yang telah lunas akan terekap ke dalam Leaderboard Penjualan resmi.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-keywords="bagaimana cara memperoleh bonus buku gratis cover depan ganci bookmark">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span class="faq-q">Bagaimana cara memperoleh bonus?</span>
+                  <span class="faq-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>Bonus diperoleh secara otomatis menyesuaikan pencapaian tingkat penjualan dan paket pemesanan yang lunas: mulai dari sertifikat digital &amp; bookmark (1–5 buku), nama di cover depan (minimal paket 6 buku ke atas), hingga bonus buku fisik gratis (1 s.d. 4 buku), gantungan kunci, dan foto quotes sesuai Tingkat 2 hingga Tingkat 5.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Empty Search Result State -->
+        <div class="empty-state-card" id="faq-empty-search" hidden>
+          <p class="empty-state-text">Tidak ditemukan pertanyaan yang cocok dengan kata kunci tersebut. Coba kata kunci lain atau hubungi Admin di bagian Bantuan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SECTION 11 — BANTUAN                                               -->
+    <!-- ================================================================== -->
+    <section id="bantuan" class="section" data-section>
+      <div class="container">
+        <div class="help-wrapper">
+          <div class="help-intro">
+            <span class="section-eyebrow">11 • Pusat Bantuan Peserta</span>
+            <h2 class="section-title">Butuh Bantuan?</h2>
+            <p class="section-subtitle">
+              Apabila terdapat informasi yang masih perlu diklarifikasi atau kamu mengalami kendala selama mengikuti INKVENTURE S01, tim kami siap membantu melalui kanal resmi berikut.
+            </p>
+            <div class="help-cta-group">
+              <a href="#" data-config-link="kontakAdmin" target="_blank" rel="noopener noreferrer" class="btn btn-slate btn-lg">
+                <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M16.5 9.75a6.75 6.75 0 0 1-9.84 5.99L3.5 16.5l.82-3.04A6.75 6.75 0 1 1 16.5 9.75Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                </svg>
+                <span>Hubungi Admin</span>
+              </a>
+              <a href="#" data-config-link="kontakTeknis" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+                <span>Bantuan Format &amp; Perangkat</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="help-channels-grid">
+            <article class="help-card">
+              <span class="help-card-num">01</span>
+              <h3 class="help-card-title">Admin Program</h3>
+              <p class="help-card-desc">Pertanyaan umum seputar kepesertaan INKVENTURE S01, jadwal kegiatan, webinar, dan pengumuman resmi.</p>
+            </article>
+
+            <article class="help-card">
+              <span class="help-card-num">02</span>
+              <h3 class="help-card-title">Bantuan Teknis Pengumpulan Naskah</h3>
+              <p class="help-card-desc">Kendala mengunduh template DOCX, perataan format bagi pengguna smartphone, penamaan dokumen, dan pengiriman file.</p>
+            </article>
+
+            <article class="help-card">
+              <span class="help-card-num">03</span>
+              <h3 class="help-card-title">Bantuan Pembayaran</h3>
+              <p class="help-card-desc">Konfirmasi pembayaran DP, pelunasan sisa buku, pemesanan paket tambahan, perhitungan ongkir, dan rekap royalti.</p>
+            </article>
+
+            <article class="help-card">
+              <span class="help-card-num">04</span>
+              <h3 class="help-card-title">Bantuan Terkait Penerbitan</h3>
+              <p class="help-card-desc">Konsultasi kesesuaian tema, etika penulisan kisah nyata, pencantuman nama pena/cover depan, dan status pengiriman buku.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================================== -->
+  <!-- FOOTER                                                               -->
+  <!-- ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="footer-brand-row">
+            <span class="footer-logo-badge">
+              <img src="assets/logo-ranah-menulis.png" alt="Logo Ranah Menulis" class="footer-logo" width="92" height="31">
+            </span>
+            <div class="footer-org-meta">
+              <strong class="footer-org-name">INKVENTURE S01</strong>
+              <span class="footer-publisher">Penyelenggara &amp; Penerbit Resmi: Ranah Menulis</span>
+            </div>
+          </div>
+          <p class="footer-theme">
+            Tema Buku: <strong>“Selamat Tinggal Luka, Halaman Baru di 2027”</strong>
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <a href="#" data-config-link="googleDriveProgram" target="_blank" rel="noopener noreferrer" class="footer-action-link">
+            <span>Akses File Program</span>
+            <svg class="icon-xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M11.5 4.5H5.5M11.5 4.5v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#beranda" class="footer-action-link" id="back-to-top-link">
+            <span>Kembali ke Atas</span>
+            <svg class="icon-xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 12.5v-9m0 0L4.5 7M8 3.5 11.5 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2027 Ranah Menulis. Portal Informasi Resmi Penulis INKVENTURE S01.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================================================================== -->
+  <!-- FLOATING QUICK MENU (MOBILE)                                         -->
+  <!-- ==================================================================== -->
+  <nav class="floating-quick-menu" id="floating-quick-menu" aria-label="Menu akses cepat mobile">
+    <a href="#" data-config-link="googleDriveProgram" target="_blank" rel="noopener noreferrer" class="quick-menu-item">
+      <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M3.5 5.5A1.5 1.5 0 0 1 5 4h3.38a1.5 1.5 0 0 1 1.06.44l1.12 1.12c.28.28.66.44 1.06.44H15a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 15 16H5a1.5 1.5 0 0 1-1.5-1.5v-9Z" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <span>Akses File</span>
+    </a>
+    <a href="#roadmap" class="quick-menu-item">
+      <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M6 5.5h9M6 10h9M6 14.5h9M3.5 5.5h.01M3.5 10h.01M3.5 14.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span>Roadmap</span>
+    </a>
+    <a href="#" data-config-link="leaderboardPenjualan" class="quick-menu-item">
+      <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M6 15.5v-4m4 4v-9m4 9V9.5M3.5 16.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span>Leaderboard</span>
+    </a>
+    <button type="button" class="quick-menu-top" id="floating-top-btn" aria-label="Kembali ke atas">
+      <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M10 15V5m0 0-4 4m4-4 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </nav>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
